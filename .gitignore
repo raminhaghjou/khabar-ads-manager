@@ -107,3 +107,13 @@ temp/
 *.sqlite3
 
 laravel-app/
+
+# Vercel
+.vercel
+
+# pnpm
+pnpm-lock.yaml
+
+# Old files
+database/
+patches/

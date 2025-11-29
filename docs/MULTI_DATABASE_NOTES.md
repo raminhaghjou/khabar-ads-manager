@@ -274,3 +274,4 @@ DATABASE_TYPE=postgres npm run db:generate
 
 ✅ **حالا می‌دانید چگونه سیستم کار می‌کند!**
 
+

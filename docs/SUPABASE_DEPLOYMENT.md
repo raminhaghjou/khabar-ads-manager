@@ -419,3 +419,4 @@ node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
 
 🎉 **تبریک! پروژه شما روی Supabase در حال اجراست!**
 
+
